@@ -1,0 +1,338 @@
+/* src/components/course-detail/CourseHeader.module.css */
+
+.navLink {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0.02em;
+  color: #5B5B5B;
+  transition: color 0.2s ease;
+}
+
+.navLink:hover {
+  color: #000000;
+}
+
+@media (max-width: 768px) {
+  .navLink {
+    font-size: 18px;
+    padding: 8px 0;
+    width: 100%;
+    border-bottom: 1px solid #f3f4f6;
+  }
+}
+/* In sabko apni globals.css ke sabse neeche jodh lijiye */
+
+.course-tab-btn {
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.course-tab-active {
+  background-color: #4cd1c0;
+  color: white;
+}
+
+.course-tab-inactive {
+  background-color: #eaeaea;
+  color: #5b5b5b;
+}
+
+.course-rating-box {
+  background-color: #eef7ff;
+  border-radius: 16px;
+  padding: 32px;
+}
+
+.course-progress-bar {
+  height: 6px;
+  background-color: #e5e7eb;
+  border-radius: 9999px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.course-progress-fill {
+  height: 100%;
+  background-color: #4cd1c0;
+  border-radius: 9999px;
+}
+/* --- NEW COURSES SECTION STYLES --- */
+.courses-section-wrapper {
+  width: 100%;
+  max-width: 1920px;
+  background-color: rgba(157, 204, 255, 0.2);
+  margin-top: 100px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.courses-inner-container {
+  max-width: 1646px;
+}
+
+.courses-main-title {
+  color: #000000;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0.02em;
+}
+
+.courses-see-all-btn {
+  color: #49BBBD;
+  font-size: 20px;
+}
+
+.course-custom-card {
+  height: 617px;
+  max-width: 374px;
+  background-color: #ffffff;
+  border-radius: 24px;
+  border: 1px solid #D9D9D9;
+}
+
+.course-card-title {
+  color: #252641;
+}
+
+.course-card-desc {
+  color: #696984;
+}
+
+/* --- MOBILE RESPONSIVE MEDIA QUERY FIX --- */
+@media (max-width: 1024px) {
+  .courses-section-wrapper {
+    height: auto !important;
+    padding-top: 60px;
+    padding-bottom: 60px;
+  }
+  .course-custom-card {
+    height: auto !important;
+    min-height: 560px;
+  }
+}
+/* --- FEATURE SECTION STYLES --- */
+.feature-section-wrapper {
+  width: 100%;
+  max-width: 1920px;
+  background-color: transparent;
+  margin-top: 100px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.feature-inner-container {
+  max-width: 1547px;
+}
+
+.feature-heading {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 36px;
+  line-height: 160%;
+  color: #2F327D; /* Premium brand purple/dark blue */
+}
+
+.feature-heading-highlight {
+  color: #49BBBD; /* Aapka brand teal color */
+}
+
+.feature-desc {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 180%;
+  color: #696984;
+}
+
+.feature-link {
+  color: #696984;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+/* Right Media Block Visual Elements */
+.shape-blue-corner {
+  border-top-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  background-color: #29B6F6;
+}
+
+.shape-green-corner {
+  border-top-left-radius: 24px;
+  border-bottom-right-radius: 24px;
+  background-color: #33EFA0;
+}
+
+/* --- MOBILE RESPONSIVE MEDIA QUERY FIX --- */
+@media (max-width: 1024px) {
+  .feature-section-wrapper {
+    height: auto !important;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .feature-heading {
+    font-size: 28px !important;
+    line-height: 140%;
+  }
+}
+/* --- DEALS SECTION STYLES --- */
+.deals-section-wrapper {
+  width: 100%;
+  max-width: 1920px;
+  background-color: transparent;
+  margin-top: 100px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.deals-inner-container {
+  max-width: 1659px;
+}
+
+.deals-main-title {
+  color: #000000;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0.02em;
+}
+
+.deals-see-all-btn {
+  color: #49BBBD;
+  font-size: 20px;
+}
+
+/* Deal Banners Custom Setup */
+.deal-custom-card {
+  height: 480px; /* Perfect proportional height for 590px outer section */
+  max-width: 420px;
+  border-radius: 28px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.deal-card-overlay {
+  background: linear-gradient(180deg, rgba(30, 31, 53, 0.4) 0%, rgba(30, 31, 53, 0.85) 100%);
+}
+
+.deal-red-tag {
+  background-color: #EE4A4A;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  border-radius: 12px;
+}
+
+.deal-card-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.03em;
+  color: #FFFFFF;
+}
+
+.deal-card-desc {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 160%;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+/* --- RESPONSIVE DEALS SCREEN RESET --- */
+@media (max-width: 1024px) {
+  .deals-section-wrapper {
+    height: auto !important;
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+  .deal-custom-card {
+    height: 420px !important;
+    max-width: 100%;
+  }
+}
+/* Footer Container */
+.footer-wrapper {
+  width: 100%;
+  max-width: 1920px;
+  background-color: #252641;
+  margin-top: 100px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-input-field {
+  width: 400px;
+  height: 60px;
+  padding: 0 24px;
+  background: transparent;
+  border: 1px solid #62637C;
+  border-radius: 9999px;
+  color: white;
+}
+
+.footer-input-field:focus {
+  outline: none;
+  border-color: #49BBBD;
+}
+
+.footer-subscribe-btn {
+  width: 179px;
+  height: 60px;
+  border-radius: 9999px;
+  background-color: #49BBBD;
+  font-weight: 500;
+  color: white;
+  transition: background 0.3s;
+}
+
+.footer-subscribe-btn:hover {
+  background-color: #3ca4a6;
+}
+
+/* --- MOBILE RESPONSIVE FIX --- */
+@media (max-width: 640px) {
+  .footer-wrapper {
+    height: auto !important;
+    padding: 40px 20px;
+  }
+  
+  .footer-input-field {
+    width: 100% !important;
+  }
+  
+  .footer-subscribe-btn {
+    width: 100% !important;
+  }
+}
+/* Logo container styling */
+.logo-container-wrapper {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.diamond-shape {
+  position: absolute;
+  width: 45px;
+  height: 45px;
+  border: 3px solid #49BBBD;
+  transform: rotate(45deg);
+  border-radius: 8px;
+}
+
+.totc-text {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 16px;
+  color: #252641;
+
+  z-index: 1;
+}
